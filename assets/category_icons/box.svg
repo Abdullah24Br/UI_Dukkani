@@ -1,0 +1,5 @@
+<svg width="50" height="50" viewBox="190 11 50 50" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <path d="M190 23C190 16.3726 195.373 11 202 11H228C234.627 11 240 16.3726 240 23V49C240 55.6274 234.627 61 228 61H202C195.373 61 190 55.6274 190 49V23Z" fill="#EEE9DD" />
+  <path d="M203.75 29.75L215 23.5L226.25 29.75V42.25L215 48.5L203.75 42.25V29.75Z" stroke-width="1.875" stroke-linecap="round" stroke-linejoin="round" stroke="#8B7951" />
+  <path d="M203.75 29.75L215 36M215 36L226.25 29.75M215 36V48.5" stroke-width="1.875" stroke-linecap="round" stroke-linejoin="round" stroke="#8B7951" />
+</svg>
